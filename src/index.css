@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #00FF00;
+  --color-brutal-black: #050505;
+  --color-gallery-white: #FFFFFF;
+  --color-plika-purple: #7B00FF;
+  --color-plika-orange: #FFB800;
+  
+  --font-display: 'Anton', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--color-brutal-black);
+  color: var(--color-gallery-white);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+/* Marquee animation */
+.marquee-track {
+  display: flex;
+  animation: marquee 20s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brutal-black); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-neon-green); 
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-plika-purple); 
+}
